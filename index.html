@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shivam Raj Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Shivam Raj</h1>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<img src="shivam new photo.jpeg" class="profile">
+
+<h2>Hello I'm Shivam Raj</h2>
+
+<p>MCA Student | Python Developer | Web Developer</p>
+
+<div class="buttons">
+
+<a href="Shivam_Resume_26.pdf" class="btn">Download Resume</a>
+
+<a href="https://github.com/shivamraj1911" target="_blank" class="btn2">GitHub</a>
+
+<a href="https://www.linkedin.com/in/shivam-raj-548349235/" target="_blank" class="btn2">LinkedIn</a>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am an MCA student currently in 4th semester.
+I work on Python, Web Development and Data Science projects.
+
+Currently pursuing internship at NIT Jalandhar and uploading projects on GitHub.
+
+</p>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div>Python</div>
+<div>Java</div>
+<div>HTML</div>
+<div>CSS</div>
+<div>JavaScript</div>
+<div>Data Science</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Live Weather Data Project</h3>
+
+<p>Python project fetching real time weather using API.</p>
+
+<a href="https://github.com/" target="_blank">View Code</a>
+
+</div>
+
+<div class="project">
+
+<h3>Research Journal Website</h3>
+
+<p>Responsive website using HTML CSS JS.</p>
+
+<a href="https://github.com/" target="_blank">View Code</a>
+
+</div>
+
+<div class="project">
+
+<h3>Customer Segmentation</h3>
+
+<p>Machine learning clustering model.</p>
+
+<a href="https://github.com/" target="_blank">View Code</a>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="msg"></p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Shivam Raj Portfolio</p>
+
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+
+(function(){
+emailjs.init("IfWgE0gju-FT0MWzo");
+})();
+
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+e.preventDefault();
+
+emailjs.send("service_15icgfe","template_m1fyf9p",{
+
+name:this[0].value,
+email:this[1].value,
+message:this[2].value
+
+}).then(function(){
+
+document.getElementById("msg").innerHTML="Message Sent Successfully!";
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>
